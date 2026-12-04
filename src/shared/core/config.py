@@ -5,4 +5,4 @@ load_dotenv()
 
 class Settings:
     """LLM 모델 설정"""
-    API_KEY
+    API_KEY 
