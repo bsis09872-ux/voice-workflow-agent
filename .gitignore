@@ -1,5 +1,12 @@
 # IDE settings
-.vscode
+# .vscode
 
 # env variable
+.env
 
+# sample voice command files
+samples/*.webm
+samples/*.wav
+
+# uploaded audio
+tmp/
